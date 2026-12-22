@@ -1,0 +1,13 @@
+{
+  "rows": 51290,
+  "orders": 25035,
+  "customers": 4873,
+  "sales": 12642905.0,
+  "profit": 1467457.2912800002,
+  "loss_lines": 12544,
+  "zero_sales_lines": 1,
+  "negative_delivery_days": 0,
+  "start": "2011-01-01",
+  "end": "2014-12-31",
+  "source_group_count": 322
+}
